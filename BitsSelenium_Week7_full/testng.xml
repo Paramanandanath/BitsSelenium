@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="BitsSeleniumSuite" parallel="methods" thread-count="3">
+  <listeners>
+    <listener class-name="com.bits.selenium.listeners.TestListener"/>
+  </listeners>
+  <test name="RegressionSuite">
+    <classes>
+      <class name="com.bits.selenium.tests.GoogleSearchTest"/>
+      <class name="com.bits.selenium.tests.NavigationTest"/>
+      <class name="com.bits.selenium.tests.ElementValidationTest"/>
+      <class name="com.bits.selenium.tests.FormSubmissionTest"/>
+      <class name="com.bits.selenium.tests.TableValidationTest"/>
+    </classes>
+  </test>
+</suite>
